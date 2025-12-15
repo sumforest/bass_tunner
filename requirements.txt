@@ -1,0 +1,5 @@
+tkinter
+numpy>=1.19.0
+sounddevice>=0.4.0
+librosa>=0.8.0
+matplotlib>=3.3.0
